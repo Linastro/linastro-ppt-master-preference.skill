@@ -4,10 +4,12 @@
 
 Applies a thoracic surgeon’s presentation preferences to thoracic surgery and medical AI slides, including research defenses, grant presentations, project kickoffs, and practice-sharing talks.
 
-## Install in Codex
+## Install
+
+Run the command and select your agent when prompted. The skill’s workflow dependencies are listed below.
 
 ```bash
-git clone https://github.com/Linastro/linastro-ppt-master-preference.skill.git "$HOME/.agents/skills/linastro-ppt-master-preference"
+npx skills add https://github.com/Linastro/linastro-ppt-master-preference.skill --skill linastro-ppt-master-preference
 ```
 
 ## Use the skill

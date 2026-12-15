@@ -4,10 +4,12 @@
 
 将胸外科医生的科研 PPT 偏好用于胸外科和医疗 AI 的答辩、基金汇报、课题启动和实践分享。
 
-## 安装到 Codex
+## 安装
+
+运行命令后，按提示选择要安装到的智能体。技能所需的配套工具见下方说明。
 
 ```bash
-git clone https://github.com/Linastro/linastro-ppt-master-preference.skill.git "$HOME/.agents/skills/linastro-ppt-master-preference"
+npx skills add https://github.com/Linastro/linastro-ppt-master-preference.skill --skill linastro-ppt-master-preference
 ```
 
 ## 使用技能
