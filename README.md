@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-Applies Chutong Lin’s presentation preferences to thoracic surgery and medical AI slides, including research defenses, grant presentations, project kickoffs, and practice-sharing talks.
+Applies a thoracic surgeon’s presentation preferences to thoracic surgery and medical AI slides, including research defenses, grant presentations, project kickoffs, and practice-sharing talks.
 
 ## Install in Codex
 
